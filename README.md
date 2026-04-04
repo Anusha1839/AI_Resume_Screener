@@ -62,7 +62,7 @@ The AI-Powered Resume Screener is a smart application that automates the process
   - Ranked Candidates
   - Extracted Skills & Keywords
 
-[![Watch the video](https://path/to/your/thumbnail.jpg)]("C:\Users\ediga\Pictures\Camera Roll\ee78a046-8f9b-4f2f-9e6e-df847d40c15a - Trim.mp4")
+[![Watch the video](https://path/to/your/thumbnail.jpg)]("(https://github.com/Anusha1839/AI_Resume_Screener/blob/main/screen%20Recording.mp4)")
 
 ---
 
