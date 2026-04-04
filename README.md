@@ -63,8 +63,8 @@ The AI-Powered Resume Screener is a smart application that automates the process
   - Extracted Skills & Keywords
 
 ## 🎥 Demo Video
-https://github.com/Anusha1839/AI_Resume_Screener/blob/main/screen%20Recording.mp4
 
+C:\Users\ediga\Pictures\Camera Roll\screen Recording.mp4
 ---
 
 ## 💡 Future Enhancements
